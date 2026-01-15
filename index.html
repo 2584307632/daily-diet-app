@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日饮食推荐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ 每日饮食推荐</h1>
+            <p>帮你决定今天吃什么</p>
+        </header>
+        
+        <main>
+            <div class="meal-type-selector">
+                <h2>选择餐型</h2>
+                <div class="meal-buttons">
+                    <button class="meal-btn active" data-type="breakfast">早餐</button>
+                    <button class="meal-btn" data-type="lunch">午餐</button>
+                    <button class="meal-btn" data-type="dinner">晚餐</button>
+                    <button class="meal-btn" data-type="snack">加餐</button>
+                </div>
+            </div>
+            
+            <div class="recommendation-section">
+                <h2>推荐结果</h2>
+                <div class="result-card">
+                    <div class="food-name" id="foodName">点击下方按钮获取推荐</div>
+                    <div class="food-description" id="foodDescription">让我们为你随机推荐一道美味佳肴</div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="primary-btn" id="generateBtn">🎲 随机推荐</button>
+                    <button class="secondary-btn" id="saveBtn">💾 保存到历史</button>
+                </div>
+            </div>
+            
+            <div class="history-section">
+                <h2>历史记录</h2>
+                <div class="history-list" id="historyList">
+                    <p class="empty-history">暂无历史记录</p>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 每日饮食推荐应用</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
